@@ -1,0 +1,10 @@
+D:\Files\OOP\OOP_LR_1_3\bin\Debug\OOP_LR_1_3.exe.config
+D:\Files\OOP\OOP_LR_1_3\bin\Debug\OOP_LR_1_3.exe
+D:\Files\OOP\OOP_LR_1_3\bin\Debug\OOP_LR_1_3.pdb
+D:\Files\OOP\OOP_LR_1_3\obj\Debug\OOP_LR_1_3.csproj.AssemblyReference.cache
+D:\Files\OOP\OOP_LR_1_3\obj\Debug\OOP_LR_1_3.Form1.resources
+D:\Files\OOP\OOP_LR_1_3\obj\Debug\OOP_LR_1_3.Properties.Resources.resources
+D:\Files\OOP\OOP_LR_1_3\obj\Debug\OOP_LR_1_3.csproj.GenerateResource.cache
+D:\Files\OOP\OOP_LR_1_3\obj\Debug\OOP_LR_1_3.csproj.CoreCompileInputs.cache
+D:\Files\OOP\OOP_LR_1_3\obj\Debug\OOP_LR_1_3.exe
+D:\Files\OOP\OOP_LR_1_3\obj\Debug\OOP_LR_1_3.pdb
