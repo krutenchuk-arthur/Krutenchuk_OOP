@@ -3,8 +3,6 @@
 #include "Kadr.h"
 using namespace std;
 
-
-// prostyy priklad vykorystannya
 int main() {
 	vector<Kadr> spysok;
 

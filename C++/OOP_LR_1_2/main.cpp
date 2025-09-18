@@ -2,23 +2,58 @@
 #include "Rectangle.h"
 using namespace std;
 
+
 int main() {
-    setlocale(LC_ALL, "UKR");
+    cout << "=== Тестування класу Rectangle ===" << endl << endl;
 
-    Rectangle r1(5, 10);
-    Rectangle r2(7, 7);
+   
+    cout << "1. Створення прямокутника зі сторонами 5 та 3:" << endl;
+    Rectangle rect1(5, 3);
+    rect1.printSides();
+    cout << "Периметр: " << rect1.calculatePerimeter() << endl;
+    cout << "Площа: " << rect1.calculateArea() << endl;
+    cout << "Чи є квадратом: " << (rect1.isSquare() ? "Так" : "Ні") << endl;
+    cout << endl;
 
-    cout << "Прямокутник 1:" << endl;
-    r1.printSides();
-    cout << "Периметр: " << r1.perimeter() << endl;
-    cout << "Площа: " << r1.area() << endl;
-    cout << "Квадрат? " << (r1.isSquare() ? "Так" : "Ні") << endl;
+   
+    cout << "2. Зміна сторін через set-методи:" << endl;
+    rect1.setA(7);
+    rect1.setB(7);
+    rect1.printSides();
+    cout << "Чи є квадратом: " << (rect1.isSquare() ? "Так" : "Ні") << endl;
+    cout << endl;
 
-    cout << "\nПрямокутник 2:" << endl;
-    r2.printSides();
-    cout << "Периметр: " << r2.perimeter() << endl;
-    cout << "Площа: " << r2.area() << endl;
-    cout << "Квадрат? " << (r2.isSquare() ? "Так" : "Ні") << endl;
+    /
+    cout << "3. Створення квадрата зі стороною 4:" << endl;
+    Rectangle square(4, 4);
+    square.printSides();
+    cout << "Периметр: " << square.calculatePerimeter() << endl;
+    cout << "Площа: " << square.calculateArea() << endl;
+    cout << "Чи є квадратом: " << (square.isSquare() ? "Так" : "Ні") << endl;
+    cout << endl;
+
+   
+    cout << "4. Спроба встановити від'ємні значення:" << endl;
+    Rectangle rect2;
+    rect2.setA(-5);
+    rect2.setB(10);
+    rect2.printSides();
+    cout << endl;
+
+   
+    cout << "5. Отримання значень через get-методи:" << endl;
+    Rectangle rect3(8, 6);
+    cout << "Сторона a: " << rect3.getA() << endl;
+    cout << "Сторона b: " << rect3.getB() << endl;
+    cout << endl;
+
+    
+    cout << "6. Прямокутник з нульовими сторонами:" << endl;
+    Rectangle zeroRect(0, 0);
+    zeroRect.printSides();
+    cout << "Периметр: " << zeroRect.calculatePerimeter() << endl;
+    cout << "Площа: " << zeroRect.calculateArea() << endl;
+    cout << "Чи є квадратом: " << (zeroRect.isSquare() ? "Так" : "Ні") << endl;
 
     return 0;
 }
